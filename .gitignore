@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Gradle
+.gradle/
+**/build/
+
+# Kotlin/Java compiled artifacts
+*.class
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated benchmark plots/reports
+images/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
